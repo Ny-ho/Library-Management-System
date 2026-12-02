@@ -1,0 +1,1 @@
+ # Template Alembic uses for new migration files

@@ -1,0 +1,1 @@
+  # Applies book rules before database operations

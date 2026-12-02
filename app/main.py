@@ -1,3 +1,4 @@
+ # Creates the FastAPI app and its lifespan
 from fastapi import FastAPI,HTTPException
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError

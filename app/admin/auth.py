@@ -1,0 +1,1 @@
+  # Restricts dashboard access to authorized staff

@@ -1,0 +1,1 @@
+ # Defines user and role database tables

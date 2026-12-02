@@ -1,0 +1,1 @@
+# Handles password hashing and JWT creation/validation

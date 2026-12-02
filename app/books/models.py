@@ -1,0 +1,1 @@
+# Defines the Book database table

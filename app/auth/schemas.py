@@ -1,0 +1,1 @@
+  # Defines registration and login request/response shapes

@@ -1,0 +1,1 @@
+# Provides shared database and signed-in-user dependencies

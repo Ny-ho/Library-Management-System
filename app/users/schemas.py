@@ -1,0 +1,1 @@
+# Defines user input and response validation

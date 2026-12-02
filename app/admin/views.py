@@ -1,0 +1,1 @@
+ # Defines which database records appear in SQLAdmin

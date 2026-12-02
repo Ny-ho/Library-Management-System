@@ -1,0 +1,1 @@
+# Defines shared application errors and HTTP responses

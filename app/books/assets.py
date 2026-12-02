@@ -1,0 +1,1 @@
+ # Tracks ebook file details and storage references

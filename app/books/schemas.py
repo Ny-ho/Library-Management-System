@@ -1,0 +1,1 @@
+# Defines BookCreate and BookResponse validation

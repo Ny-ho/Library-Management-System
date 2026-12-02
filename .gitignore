@@ -1,3 +1,4 @@
+# Lists files Git must ignore
 .venv/
 __pycache__/
 *.py[cod]
