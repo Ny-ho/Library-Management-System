@@ -1,4 +1,11 @@
 # Reads and writes book records in the database.. The repository handles database lookups and adds a book to the session
+# User enters ISBN
+#   → API route receives it
+#   → route calls service
+#   → service calls get_book_by_isbn(session, isbn)
+#   → repository queries PostgreSQL
+#   → matching Book or None comes back
+
 from sqlmodel import Session,select
 from app.books.models import Book
 
@@ -16,3 +23,4 @@ def get_books(session:Session,offset:int=0,limit:int =100)-> list[Book]:
 def add_book(session:Session,book: Book)->Book:
     session.add(book)
     return book
+#add_book only adds the object to the session; the service will commit it to PostgreSQL.
