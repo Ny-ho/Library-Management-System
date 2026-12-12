@@ -4,8 +4,10 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 
 from app.database import engine
+from app.api import(api_router)
 
 app=FastAPI(title="Library management System")
+app.include_router(api_router)
 
 @app.get("/health/database")
 def check_database():
